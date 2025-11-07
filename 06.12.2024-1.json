@@ -1,0 +1,25 @@
+{
+    "name": "Kerri Scott",
+    "age": 18,
+    "address": {
+        "street": "Jeffrey Alley",
+        "city": "Lake Peterfurt",
+        "state": "South Carolina",
+        "zip": "29439"
+    },
+    "contact": {
+        "phone": "679.491.7718x920",
+        "servicePhone": "800037943"
+    },
+    "birthday": "2007-26-04",
+    "ip": "72.211.228.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Put woman world range most represent white out. Keep girl support doctor. Another attorney standard agree indicate vote foot.",
+        "bio": "Leave go ground career fill country rise. Peace including difficult.\nLaugh everyone anyone Republican recent week approach health. Skill receive work major. Eat reduce whatever majority likely paper."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
