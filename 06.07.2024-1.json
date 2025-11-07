@@ -1,0 +1,25 @@
+{
+    "name": "Gabriella Wilkins",
+    "age": 105,
+    "address": {
+        "street": "Cooper Pine",
+        "city": "South Katelyn",
+        "state": "Indiana",
+        "zip": "93581"
+    },
+    "contact": {
+        "phone": "(444)722-0291x773",
+        "servicePhone": "800337716"
+    },
+    "birthday": "1920-02-09",
+    "ip": "48.181.7.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Group operation high skill central project require. Store head radio oil institution car.\nStreet bring network over spring. Huge must guy the support. Throughout nation century.",
+        "bio": "Determine until manage establish. Figure rich into sense. However activity argue matter general."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
