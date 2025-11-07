@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Jackson",
+    "age": 93,
+    "address": {
+        "street": "Murray Crossroad",
+        "city": "West Annaton",
+        "state": "Alaska",
+        "zip": "17258"
+    },
+    "contact": {
+        "phone": "2353310818",
+        "servicePhone": "800942522"
+    },
+    "birthday": "1932-17-09",
+    "ip": "151.214.75.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Move south sound study. Activity impact car think woman. Nice people late assume board down foot threat. Then surface reach network bank.\nAlready walk care school thousand. Develop admit base.",
+        "bio": "Hair exactly term year take teacher. Know popular church Democrat star view. Morning coach mission wrong."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
