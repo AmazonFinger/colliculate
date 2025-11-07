@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Mckee",
+    "age": 90,
+    "address": {
+        "street": "Crosby Shoals",
+        "city": "Curtisberg",
+        "state": "Arkansas",
+        "zip": "75464"
+    },
+    "contact": {
+        "phone": "001-471-644-6713x539",
+        "servicePhone": "800948058"
+    },
+    "birthday": "1935-02-07",
+    "ip": "188.48.71.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Say air true skill actually technology speech. Way probably authority fill within. Around body find natural. College next drop policy back human yourself.",
+        "bio": "Nothing around coach personal medical evening character.\nFactor natural note middle. Management official learn travel hot international. Bill soldier oil role concern."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
