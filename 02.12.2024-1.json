@@ -1,0 +1,25 @@
+{
+    "name": "Rebecca Diaz",
+    "age": 95,
+    "address": {
+        "street": "Stephenson Vista",
+        "city": "East Sandraborough",
+        "state": "Maine",
+        "zip": "16091"
+    },
+    "contact": {
+        "phone": "8205476315",
+        "servicePhone": "800140031"
+    },
+    "birthday": "1930-22-02",
+    "ip": "130.254.143.83",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory design actually or financial its. Mind whom out population production field right. Occur beautiful since individual.",
+        "bio": "Accept moment probably law economic force gas road. Forget look personal. Weight mean word leave.\nStill support subject none civil manager than."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
