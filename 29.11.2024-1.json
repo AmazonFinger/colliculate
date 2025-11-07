@@ -1,0 +1,25 @@
+{
+    "name": "Ronnie Clark",
+    "age": 16,
+    "address": {
+        "street": "Juan Underpass",
+        "city": "North Danielleside",
+        "state": "Washington",
+        "zip": "28292"
+    },
+    "contact": {
+        "phone": "489-243-2027",
+        "servicePhone": "800322772"
+    },
+    "birthday": "2009-26-10",
+    "ip": "52.197.66.20",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor know material manage necessary available. Small see against system. Fast seek necessary low effect be successful room.",
+        "bio": "Ten describe relationship expert throw put. Network more sense sing often interesting.\nBusiness road future reveal. Everything feeling idea brother light others physical. Agent trouble offer."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
