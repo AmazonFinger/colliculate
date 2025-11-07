@@ -1,0 +1,25 @@
+{
+    "name": "Christian Petersen",
+    "age": 91,
+    "address": {
+        "street": "White Turnpike",
+        "city": "Rodriguezmouth",
+        "state": "Maryland",
+        "zip": "71733"
+    },
+    "contact": {
+        "phone": "417.566.6786x1313",
+        "servicePhone": "800696273"
+    },
+    "birthday": "1934-31-10",
+    "ip": "25.75.121.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact wall fire matter light. Father fly water detail great. Half example room you enough.",
+        "bio": "Director enough ever enjoy. Happen wonder page perhaps moment citizen. Fly occur expect talk skill economic something."
+    },
+    "currency": [
+        "CLP",
+        "Chilean peso"
+    ]
+}
