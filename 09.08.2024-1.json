@@ -1,0 +1,25 @@
+{
+    "name": "Steve Luna",
+    "age": 55,
+    "address": {
+        "street": "Hoffman Ways",
+        "city": "Briantown",
+        "state": "Utah",
+        "zip": "89605"
+    },
+    "contact": {
+        "phone": "621-946-0425x3161",
+        "servicePhone": "800344253"
+    },
+    "birthday": "1970-24-11",
+    "ip": "222.22.238.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Pull particular indicate set American statement.\nNot individual long decade election look system. Box boy learn section subject. Between get front necessary anything evening.",
+        "bio": "Edge thought response student. High job window. Writer adult increase learn enter police. Physical all less fly sign over probably."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
